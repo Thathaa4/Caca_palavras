@@ -1,0 +1,14 @@
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\bin\Debug\net10.0\Caça palavras.exe
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\bin\Debug\net10.0\Caça palavras.deps.json
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\bin\Debug\net10.0\Caça palavras.runtimeconfig.json
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\bin\Debug\net10.0\Caça palavras.dll
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\bin\Debug\net10.0\Caça palavras.pdb
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.AssemblyInfoInputs.cache
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.AssemblyInfo.cs
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.csproj.CoreCompileInputs.cache
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.dll
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\refint\Caça palavras.dll
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.pdb
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\Caça palavras.genruntimeconfig.cache
+C:\Users\diast\OneDrive\Área de Trabalho\visual studio\Caça palavras\Caça palavras\obj\Debug\net10.0\ref\Caça palavras.dll
